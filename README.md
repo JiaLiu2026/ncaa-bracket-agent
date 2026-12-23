@@ -179,4 +179,4 @@ MIT - see `LICENSE`.
 
 ## Author
 
-Jia Luise Liu - Columbia University, Computer Science '26.
+Jia L Liu - Columbia University, Computer Science '26.
