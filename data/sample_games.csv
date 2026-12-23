@@ -1,0 +1,631 @@
+year,round,region,winner,loser,winner_seed,loser_seed,winner_pts,loser_pts
+2015,R64,East,Pine Forest E01,Red River E16,1,16,78,65
+2015,R64,East,Wolf Mountain E08,Ridgeview E09,8,9,67,65
+2015,R64,East,Winchester E05,Fox Valley E12,5,12,80,80
+2015,R64,East,Bay Point E13,Silver Creek E04,13,4,81,66
+2015,R64,East,Winchester E06,Northbrook E11,6,11,71,67
+2015,R64,East,Wolf Mountain E03,Northbrook E14,3,14,69,61
+2015,R64,East,Wolf Mountain E07,Palmetto State E10,7,10,77,73
+2015,R64,East,Northbrook E02,Wolf Mountain E15,2,15,77,64
+2015,R32,East,Pine Forest E01,Wolf Mountain E08,1,8,84,69
+2015,R32,East,Winchester E05,Bay Point E13,5,13,77,73
+2015,R32,East,Winchester E06,Wolf Mountain E03,6,3,69,64
+2015,R32,East,Northbrook E02,Wolf Mountain E07,2,7,74,69
+2015,S16,East,Pine Forest E01,Winchester E05,1,5,73,70
+2015,S16,East,Northbrook E02,Winchester E06,2,6,69,65
+2015,E8,East,Northbrook E02,Pine Forest E01,2,1,74,70
+2015,R64,West,Granite Tech W01,Pine Forest W16,1,16,72,67
+2015,R64,West,Winchester W08,Bay Point W09,8,9,72,70
+2015,R64,West,Pine Forest W12,Lakeshore W05,12,5,68,65
+2015,R64,West,Ironwood W04,Granite Tech W13,4,13,83,66
+2015,R64,West,Wolf Mountain W06,Northbrook W11,6,11,66,64
+2015,R64,West,Mt. Carver W03,Ironwood W14,3,14,76,61
+2015,R64,West,Winchester W07,Ridgeview W10,7,10,75,68
+2015,R64,West,Fox Valley W02,Lakeshore W15,2,15,78,64
+2015,R32,West,Winchester W08,Granite Tech W01,8,1,76,64
+2015,R32,West,Ironwood W04,Pine Forest W12,4,12,75,72
+2015,R32,West,Wolf Mountain W06,Mt. Carver W03,6,3,76,71
+2015,R32,West,Winchester W07,Fox Valley W02,7,2,68,68
+2015,S16,West,Ironwood W04,Winchester W08,4,8,78,76
+2015,S16,West,Winchester W07,Wolf Mountain W06,7,6,68,61
+2015,E8,West,Winchester W07,Ironwood W04,7,4,75,74
+2015,R64,South,Red River S16,Pine Forest S01,16,1,72,65
+2015,R64,South,Red River S08,Pine Forest S09,8,9,72,68
+2015,R64,South,Blue Harbor S12,Fox Valley S05,12,5,70,65
+2015,R64,South,Ridgeview S04,Silver Creek S13,4,13,76,67
+2015,R64,South,Fox Valley S06,Silver Creek S11,6,11,71,63
+2015,R64,South,Pine Forest S03,Silver Creek S14,3,14,80,72
+2015,R64,South,Blue Harbor S07,Blue Harbor S10,7,10,71,68
+2015,R64,South,Fox Valley S02,Palmetto State S15,2,15,73,62
+2015,R32,South,Red River S16,Red River S08,16,8,70,66
+2015,R32,South,Ridgeview S04,Blue Harbor S12,4,12,74,72
+2015,R32,South,Pine Forest S03,Fox Valley S06,3,6,76,73
+2015,R32,South,Fox Valley S02,Blue Harbor S07,2,7,69,68
+2015,S16,South,Ridgeview S04,Red River S16,4,16,73,69
+2015,S16,South,Fox Valley S02,Pine Forest S03,2,3,74,67
+2015,E8,South,Fox Valley S02,Ridgeview S04,2,4,71,70
+2015,R64,Midwest,Silver Creek M01,Bay Point M16,1,16,81,60
+2015,R64,Midwest,Silver Creek M09,Bay Point M08,9,8,74,73
+2015,R64,Midwest,Lakeshore M05,Fox Valley M12,5,12,75,64
+2015,R64,Midwest,Fox Valley M04,Winchester M13,4,13,77,61
+2015,R64,Midwest,Pine Forest M11,Fox Valley M06,11,6,79,73
+2015,R64,Midwest,Ridgeview M03,Granite Tech M14,3,14,71,68
+2015,R64,Midwest,Winchester M10,Cedar Ridge M07,10,7,70,67
+2015,R64,Midwest,Lakeshore M02,Ironwood M15,2,15,75,62
+2015,R32,Midwest,Silver Creek M01,Silver Creek M09,1,9,71,63
+2015,R32,Midwest,Fox Valley M04,Lakeshore M05,4,5,71,63
+2015,R32,Midwest,Ridgeview M03,Pine Forest M11,3,11,72,72
+2015,R32,Midwest,Winchester M10,Lakeshore M02,10,2,66,62
+2015,S16,Midwest,Silver Creek M01,Fox Valley M04,1,4,71,65
+2015,S16,Midwest,Ridgeview M03,Winchester M10,3,10,77,74
+2015,E8,Midwest,Silver Creek M01,Ridgeview M03,1,3,78,63
+2015,F4,FinalFour,Winchester W07,Northbrook E02,7,2,68,64
+2015,F4,FinalFour,Fox Valley S02,Silver Creek M01,2,1,67,66
+2015,NCG,FinalFour,Fox Valley S02,Winchester W07,2,7,69,69
+2016,R64,East,Red River E01,Fox Valley E16,1,16,76,65
+2016,R64,East,Silver Creek E08,Ironwood E09,8,9,71,69
+2016,R64,East,Granite Tech E05,Northbrook E12,5,12,68,64
+2016,R64,East,Mt. Carver E13,Granite Tech E04,13,4,69,66
+2016,R64,East,Ridgeview E06,Pine Forest E11,6,11,71,67
+2016,R64,East,Blue Harbor E03,Ironwood E14,3,14,74,63
+2016,R64,East,Red River E07,Granite Tech E10,7,10,72,68
+2016,R64,East,Ironwood E02,Fox Valley E15,2,15,72,66
+2016,R32,East,Red River E01,Silver Creek E08,1,8,69,65
+2016,R32,East,Granite Tech E05,Mt. Carver E13,5,13,77,66
+2016,R32,East,Blue Harbor E03,Ridgeview E06,3,6,80,72
+2016,R32,East,Ironwood E02,Red River E07,2,7,62,60
+2016,S16,East,Red River E01,Granite Tech E05,1,5,69,65
+2016,S16,East,Ironwood E02,Blue Harbor E03,2,3,67,66
+2016,E8,East,Red River E01,Ironwood E02,1,2,75,58
+2016,R64,West,Northbrook W01,Silver Creek W16,1,16,78,64
+2016,R64,West,Red River W09,Wolf Mountain W08,9,8,67,66
+2016,R64,West,Ridgeview W05,Red River W12,5,12,77,64
+2016,R64,West,Northbrook W04,Palmetto State W13,4,13,72,69
+2016,R64,West,Blue Harbor W11,Granite Tech W06,11,6,73,71
+2016,R64,West,Palmetto State W03,Northbrook W14,3,14,71,67
+2016,R64,West,Palmetto State W10,Palmetto State W07,10,7,66,63
+2016,R64,West,Red River W02,Ironwood W15,2,15,79,77
+2016,R32,West,Northbrook W01,Red River W09,1,9,72,71
+2016,R32,West,Ridgeview W05,Northbrook W04,5,4,68,68
+2016,R32,West,Palmetto State W03,Blue Harbor W11,3,11,72,64
+2016,R32,West,Red River W02,Palmetto State W10,2,10,75,69
+2016,S16,West,Ridgeview W05,Northbrook W01,5,1,70,69
+2016,S16,West,Palmetto State W03,Red River W02,3,2,65,65
+2016,E8,West,Ridgeview W05,Palmetto State W03,5,3,73,68
+2016,R64,South,Palmetto State S01,Wolf Mountain S16,1,16,74,63
+2016,R64,South,Ironwood S08,Silver Creek S09,8,9,76,75
+2016,R64,South,Granite Tech S05,Pine Forest S12,5,12,73,65
+2016,R64,South,Ridgeview S04,Fox Valley S13,4,13,72,64
+2016,R64,South,Blue Harbor S06,Palmetto State S11,6,11,69,67
+2016,R64,South,Wolf Mountain S03,Granite Tech S14,3,14,68,62
+2016,R64,South,Mt. Carver S07,Cedar Ridge S10,7,10,73,71
+2016,R64,South,Northbrook S02,Palmetto State S15,2,15,80,65
+2016,R32,South,Palmetto State S01,Ironwood S08,1,8,69,62
+2016,R32,South,Ridgeview S04,Granite Tech S05,4,5,73,61
+2016,R32,South,Wolf Mountain S03,Blue Harbor S06,3,6,69,69
+2016,R32,South,Mt. Carver S07,Northbrook S02,7,2,74,69
+2016,S16,South,Palmetto State S01,Ridgeview S04,1,4,73,68
+2016,S16,South,Wolf Mountain S03,Mt. Carver S07,3,7,77,65
+2016,E8,South,Wolf Mountain S03,Palmetto State S01,3,1,72,71
+2016,R64,Midwest,Northbrook M01,Granite Tech M16,1,16,70,60
+2016,R64,Midwest,Ironwood M09,Bay Point M08,9,8,70,66
+2016,R64,Midwest,Ridgeview M05,Winchester M12,5,12,87,68
+2016,R64,Midwest,Cedar Ridge M13,Northbrook M04,13,4,73,67
+2016,R64,Midwest,Bay Point M06,Winchester M11,6,11,68,66
+2016,R64,Midwest,Fox Valley M03,Silver Creek M14,3,14,74,66
+2016,R64,Midwest,Red River M07,Bay Point M10,7,10,72,71
+2016,R64,Midwest,Ridgeview M15,Northbrook M02,15,2,66,59
+2016,R32,Midwest,Northbrook M01,Ironwood M09,1,9,74,69
+2016,R32,Midwest,Ridgeview M05,Cedar Ridge M13,5,13,67,62
+2016,R32,Midwest,Bay Point M06,Fox Valley M03,6,3,67,67
+2016,R32,Midwest,Red River M07,Ridgeview M15,7,15,67,66
+2016,S16,Midwest,Northbrook M01,Ridgeview M05,1,5,68,65
+2016,S16,Midwest,Bay Point M06,Red River M07,6,7,75,69
+2016,E8,Midwest,Northbrook M01,Bay Point M06,1,6,73,62
+2016,F4,FinalFour,Red River E01,Ridgeview W05,1,5,72,66
+2016,F4,FinalFour,Northbrook M01,Wolf Mountain S03,1,3,69,66
+2016,NCG,FinalFour,Red River E01,Northbrook M01,1,1,67,67
+2017,R64,East,Cedar Ridge E01,Silver Creek E16,1,16,77,66
+2017,R64,East,Mt. Carver E08,Mt. Carver E09,8,9,75,70
+2017,R64,East,Winchester E05,Wolf Mountain E12,5,12,73,73
+2017,R64,East,Fox Valley E13,Ironwood E04,13,4,70,66
+2017,R64,East,Pine Forest E11,Cedar Ridge E06,11,6,78,73
+2017,R64,East,Fox Valley E03,Mt. Carver E14,3,14,77,71
+2017,R64,East,Palmetto State E07,Ridgeview E10,7,10,70,65
+2017,R64,East,Mt. Carver E02,Blue Harbor E15,2,15,80,67
+2017,R32,East,Cedar Ridge E01,Mt. Carver E08,1,8,75,70
+2017,R32,East,Winchester E05,Fox Valley E13,5,13,75,67
+2017,R32,East,Pine Forest E11,Fox Valley E03,11,3,74,73
+2017,R32,East,Palmetto State E07,Mt. Carver E02,7,2,70,66
+2017,S16,East,Cedar Ridge E01,Winchester E05,1,5,71,69
+2017,S16,East,Palmetto State E07,Pine Forest E11,7,11,71,70
+2017,E8,East,Palmetto State E07,Cedar Ridge E01,7,1,68,65
+2017,R64,West,Northbrook W01,Mt. Carver W16,1,16,75,65
+2017,R64,West,Fox Valley W08,Northbrook W09,8,9,70,70
+2017,R64,West,Cedar Ridge W12,Wolf Mountain W05,12,5,72,67
+2017,R64,West,Pine Forest W04,Wolf Mountain W13,4,13,71,70
+2017,R64,West,Red River W06,Lakeshore W11,6,11,78,70
+2017,R64,West,Winchester W03,Mt. Carver W14,3,14,74,71
+2017,R64,West,Pine Forest W10,Cedar Ridge W07,10,7,74,71
+2017,R64,West,Wolf Mountain W02,Silver Creek W15,2,15,74,73
+2017,R32,West,Northbrook W01,Fox Valley W08,1,8,72,65
+2017,R32,West,Pine Forest W04,Cedar Ridge W12,4,12,65,63
+2017,R32,West,Red River W06,Winchester W03,6,3,65,63
+2017,R32,West,Wolf Mountain W02,Pine Forest W10,2,10,78,70
+2017,S16,West,Northbrook W01,Pine Forest W04,1,4,77,62
+2017,S16,West,Wolf Mountain W02,Red River W06,2,6,76,75
+2017,E8,West,Wolf Mountain W02,Northbrook W01,2,1,78,74
+2017,R64,South,Wolf Mountain S01,Cedar Ridge S16,1,16,69,55
+2017,R64,South,Red River S08,Pine Forest S09,8,9,74,74
+2017,R64,South,Silver Creek S05,Ironwood S12,5,12,71,69
+2017,R64,South,Palmetto State S04,Palmetto State S13,4,13,76,68
+2017,R64,South,Blue Harbor S06,Granite Tech S11,6,11,73,62
+2017,R64,South,Blue Harbor S03,Palmetto State S14,3,14,80,69
+2017,R64,South,Northbrook S10,Ironwood S07,10,7,74,67
+2017,R64,South,Fox Valley S15,Blue Harbor S02,15,2,74,71
+2017,R32,South,Wolf Mountain S01,Red River S08,1,8,71,71
+2017,R32,South,Silver Creek S05,Palmetto State S04,5,4,74,69
+2017,R32,South,Blue Harbor S06,Blue Harbor S03,6,3,74,67
+2017,R32,South,Northbrook S10,Fox Valley S15,10,15,75,69
+2017,S16,South,Wolf Mountain S01,Silver Creek S05,1,5,72,71
+2017,S16,South,Blue Harbor S06,Northbrook S10,6,10,73,73
+2017,E8,South,Wolf Mountain S01,Blue Harbor S06,1,6,77,75
+2017,R64,Midwest,Red River M01,Mt. Carver M16,1,16,74,58
+2017,R64,Midwest,Northbrook M08,Cedar Ridge M09,8,9,78,75
+2017,R64,Midwest,Lakeshore M05,Palmetto State M12,5,12,67,65
+2017,R64,Midwest,Granite Tech M04,Bay Point M13,4,13,72,67
+2017,R64,Midwest,Winchester M06,Lakeshore M11,6,11,70,67
+2017,R64,Midwest,Cedar Ridge M03,Bay Point M14,3,14,72,68
+2017,R64,Midwest,Silver Creek M07,Silver Creek M10,7,10,77,64
+2017,R64,Midwest,Fox Valley M02,Wolf Mountain M15,2,15,76,66
+2017,R32,Midwest,Red River M01,Northbrook M08,1,8,67,63
+2017,R32,Midwest,Granite Tech M04,Lakeshore M05,4,5,69,67
+2017,R32,Midwest,Cedar Ridge M03,Winchester M06,3,6,73,69
+2017,R32,Midwest,Fox Valley M02,Silver Creek M07,2,7,73,71
+2017,S16,Midwest,Granite Tech M04,Red River M01,4,1,67,61
+2017,S16,Midwest,Fox Valley M02,Cedar Ridge M03,2,3,64,64
+2017,E8,Midwest,Fox Valley M02,Granite Tech M04,2,4,67,66
+2017,F4,FinalFour,Wolf Mountain W02,Palmetto State E07,2,7,77,70
+2017,F4,FinalFour,Fox Valley M02,Wolf Mountain S01,2,1,74,63
+2017,NCG,FinalFour,Fox Valley M02,Wolf Mountain W02,2,2,79,64
+2018,R64,East,Ironwood E16,Northbrook E01,16,1,77,63
+2018,R64,East,Ironwood E09,Silver Creek E08,9,8,71,69
+2018,R64,East,Granite Tech E05,Blue Harbor E12,5,12,81,69
+2018,R64,East,Blue Harbor E04,Blue Harbor E13,4,13,68,67
+2018,R64,East,Mt. Carver E11,Ironwood E06,11,6,75,68
+2018,R64,East,Bay Point E03,Winchester E14,3,14,74,67
+2018,R64,East,Lakeshore E10,Ridgeview E07,10,7,65,55
+2018,R64,East,Ironwood E02,Pine Forest E15,2,15,78,58
+2018,R32,East,Ironwood E09,Ironwood E16,9,16,77,73
+2018,R32,East,Granite Tech E05,Blue Harbor E04,5,4,74,73
+2018,R32,East,Bay Point E03,Mt. Carver E11,3,11,76,62
+2018,R32,East,Ironwood E02,Lakeshore E10,2,10,68,67
+2018,S16,East,Ironwood E09,Granite Tech E05,9,5,76,68
+2018,S16,East,Bay Point E03,Ironwood E02,3,2,77,76
+2018,E8,East,Bay Point E03,Ironwood E09,3,9,70,70
+2018,R64,West,Pine Forest W01,Fox Valley W16,1,16,78,67
+2018,R64,West,Red River W08,Winchester W09,8,9,76,66
+2018,R64,West,Granite Tech W05,Pine Forest W12,5,12,70,66
+2018,R64,West,Bay Point W13,Lakeshore W04,13,4,75,65
+2018,R64,West,Blue Harbor W06,Lakeshore W11,6,11,69,66
+2018,R64,West,Silver Creek W03,Winchester W14,3,14,76,65
+2018,R64,West,Blue Harbor W10,Cedar Ridge W07,10,7,78,69
+2018,R64,West,Red River W02,Ironwood W15,2,15,71,71
+2018,R32,West,Pine Forest W01,Red River W08,1,8,67,56
+2018,R32,West,Granite Tech W05,Bay Point W13,5,13,72,71
+2018,R32,West,Blue Harbor W06,Silver Creek W03,6,3,67,65
+2018,R32,West,Blue Harbor W10,Red River W02,10,2,72,71
+2018,S16,West,Pine Forest W01,Granite Tech W05,1,5,72,62
+2018,S16,West,Blue Harbor W10,Blue Harbor W06,10,6,73,61
+2018,E8,West,Pine Forest W01,Blue Harbor W10,1,10,74,61
+2018,R64,South,Bay Point S01,Northbrook S16,1,16,76,70
+2018,R64,South,Ridgeview S09,Ridgeview S08,9,8,70,67
+2018,R64,South,Bay Point S05,Silver Creek S12,5,12,73,62
+2018,R64,South,Cedar Ridge S04,Ironwood S13,4,13,69,68
+2018,R64,South,Silver Creek S06,Bay Point S11,6,11,76,68
+2018,R64,South,Blue Harbor S03,Pine Forest S14,3,14,74,65
+2018,R64,South,Bay Point S07,Northbrook S10,7,10,71,70
+2018,R64,South,Fox Valley S02,Granite Tech S15,2,15,82,65
+2018,R32,South,Bay Point S01,Ridgeview S09,1,9,79,65
+2018,R32,South,Cedar Ridge S04,Bay Point S05,4,5,67,64
+2018,R32,South,Blue Harbor S03,Silver Creek S06,3,6,81,67
+2018,R32,South,Fox Valley S02,Bay Point S07,2,7,78,67
+2018,S16,South,Bay Point S01,Cedar Ridge S04,1,4,68,63
+2018,S16,South,Fox Valley S02,Blue Harbor S03,2,3,73,73
+2018,E8,South,Bay Point S01,Fox Valley S02,1,2,73,71
+2018,R64,Midwest,Ridgeview M01,Red River M16,1,16,80,66
+2018,R64,Midwest,Ironwood M08,Northbrook M09,8,9,70,65
+2018,R64,Midwest,Ironwood M05,Ridgeview M12,5,12,66,66
+2018,R64,Midwest,Wolf Mountain M04,Ironwood M13,4,13,76,65
+2018,R64,Midwest,Cedar Ridge M11,Wolf Mountain M06,11,6,66,65
+2018,R64,Midwest,Northbrook M03,Mt. Carver M14,3,14,73,68
+2018,R64,Midwest,Silver Creek M10,Palmetto State M07,10,7,71,67
+2018,R64,Midwest,Blue Harbor M02,Red River M15,2,15,71,56
+2018,R32,Midwest,Ridgeview M01,Ironwood M08,1,8,69,61
+2018,R32,Midwest,Wolf Mountain M04,Ironwood M05,4,5,78,65
+2018,R32,Midwest,Cedar Ridge M11,Northbrook M03,11,3,67,59
+2018,R32,Midwest,Silver Creek M10,Blue Harbor M02,10,2,80,71
+2018,S16,Midwest,Ridgeview M01,Wolf Mountain M04,1,4,69,69
+2018,S16,Midwest,Cedar Ridge M11,Silver Creek M10,11,10,74,69
+2018,E8,Midwest,Ridgeview M01,Cedar Ridge M11,1,11,75,71
+2018,F4,FinalFour,Pine Forest W01,Bay Point E03,1,3,71,70
+2018,F4,FinalFour,Bay Point S01,Ridgeview M01,1,1,82,80
+2018,NCG,FinalFour,Pine Forest W01,Bay Point S01,1,1,75,71
+2019,R64,East,Cedar Ridge E01,Granite Tech E16,1,16,82,72
+2019,R64,East,Blue Harbor E09,Mt. Carver E08,9,8,68,64
+2019,R64,East,Palmetto State E05,Mt. Carver E12,5,12,81,67
+2019,R64,East,Blue Harbor E04,Wolf Mountain E13,4,13,79,60
+2019,R64,East,Winchester E11,Ironwood E06,11,6,74,70
+2019,R64,East,Pine Forest E14,Bay Point E03,14,3,73,59
+2019,R64,East,Palmetto State E10,Ironwood E07,10,7,73,70
+2019,R64,East,Northbrook E02,Mt. Carver E15,2,15,76,63
+2019,R32,East,Cedar Ridge E01,Blue Harbor E09,1,9,68,65
+2019,R32,East,Palmetto State E05,Blue Harbor E04,5,4,72,71
+2019,R32,East,Winchester E11,Pine Forest E14,11,14,74,73
+2019,R32,East,Northbrook E02,Palmetto State E10,2,10,72,66
+2019,S16,East,Cedar Ridge E01,Palmetto State E05,1,5,80,65
+2019,S16,East,Winchester E11,Northbrook E02,11,2,70,58
+2019,E8,East,Cedar Ridge E01,Winchester E11,1,11,77,65
+2019,R64,West,Wolf Mountain W01,Fox Valley W16,1,16,76,59
+2019,R64,West,Blue Harbor W08,Lakeshore W09,8,9,69,69
+2019,R64,West,Mt. Carver W12,Winchester W05,12,5,69,64
+2019,R64,West,Wolf Mountain W04,Palmetto State W13,4,13,67,66
+2019,R64,West,Palmetto State W06,Wolf Mountain W11,6,11,77,66
+2019,R64,West,Ridgeview W03,Granite Tech W14,3,14,77,71
+2019,R64,West,Granite Tech W07,Cedar Ridge W10,7,10,71,65
+2019,R64,West,Mt. Carver W02,Wolf Mountain W15,2,15,67,52
+2019,R32,West,Wolf Mountain W01,Blue Harbor W08,1,8,75,74
+2019,R32,West,Wolf Mountain W04,Mt. Carver W12,4,12,74,63
+2019,R32,West,Palmetto State W06,Ridgeview W03,6,3,73,67
+2019,R32,West,Mt. Carver W02,Granite Tech W07,2,7,69,67
+2019,S16,West,Wolf Mountain W01,Wolf Mountain W04,1,4,69,65
+2019,S16,West,Palmetto State W06,Mt. Carver W02,6,2,69,68
+2019,E8,West,Wolf Mountain W01,Palmetto State W06,1,6,68,68
+2019,R64,South,Cedar Ridge S01,Red River S16,1,16,80,64
+2019,R64,South,Ironwood S09,Mt. Carver S08,9,8,70,62
+2019,R64,South,Blue Harbor S05,Silver Creek S12,5,12,73,67
+2019,R64,South,Palmetto State S04,Fox Valley S13,4,13,67,66
+2019,R64,South,Wolf Mountain S11,Northbrook S06,11,6,76,72
+2019,R64,South,Ironwood S03,Ridgeview S14,3,14,68,64
+2019,R64,South,Northbrook S07,Wolf Mountain S10,7,10,76,74
+2019,R64,South,Blue Harbor S02,Bay Point S15,2,15,79,67
+2019,R32,South,Cedar Ridge S01,Ironwood S09,1,9,71,70
+2019,R32,South,Palmetto State S04,Blue Harbor S05,4,5,75,68
+2019,R32,South,Ironwood S03,Wolf Mountain S11,3,11,73,63
+2019,R32,South,Blue Harbor S02,Northbrook S07,2,7,75,74
+2019,S16,South,Cedar Ridge S01,Palmetto State S04,1,4,71,67
+2019,S16,South,Blue Harbor S02,Ironwood S03,2,3,67,66
+2019,E8,South,Blue Harbor S02,Cedar Ridge S01,2,1,73,70
+2019,R64,Midwest,Ridgeview M01,Silver Creek M16,1,16,70,69
+2019,R64,Midwest,Palmetto State M08,Palmetto State M09,8,9,75,72
+2019,R64,Midwest,Cedar Ridge M05,Palmetto State M12,5,12,75,69
+2019,R64,Midwest,Bay Point M04,Red River M13,4,13,71,66
+2019,R64,Midwest,Ironwood M06,Red River M11,6,11,76,75
+2019,R64,Midwest,Mt. Carver M03,Granite Tech M14,3,14,72,62
+2019,R64,Midwest,Winchester M07,Red River M10,7,10,72,69
+2019,R64,Midwest,Silver Creek M02,Palmetto State M15,2,15,72,69
+2019,R32,Midwest,Ridgeview M01,Palmetto State M08,1,8,69,55
+2019,R32,Midwest,Bay Point M04,Cedar Ridge M05,4,5,76,76
+2019,R32,Midwest,Mt. Carver M03,Ironwood M06,3,6,71,70
+2019,R32,Midwest,Winchester M07,Silver Creek M02,7,2,77,70
+2019,S16,Midwest,Ridgeview M01,Bay Point M04,1,4,71,64
+2019,S16,Midwest,Mt. Carver M03,Winchester M07,3,7,72,66
+2019,E8,Midwest,Ridgeview M01,Mt. Carver M03,1,3,69,63
+2019,F4,FinalFour,Wolf Mountain W01,Cedar Ridge E01,1,1,76,64
+2019,F4,FinalFour,Ridgeview M01,Blue Harbor S02,1,2,62,60
+2019,NCG,FinalFour,Ridgeview M01,Wolf Mountain W01,1,1,70,64
+2020,R64,East,Northbrook E01,Ironwood E16,1,16,77,64
+2020,R64,East,Granite Tech E09,Mt. Carver E08,9,8,71,70
+2020,R64,East,Wolf Mountain E05,Ironwood E12,5,12,71,64
+2020,R64,East,Wolf Mountain E04,Red River E13,4,13,71,63
+2020,R64,East,Ironwood E06,Red River E11,6,11,75,65
+2020,R64,East,Lakeshore E14,Bay Point E03,14,3,73,53
+2020,R64,East,Ironwood E07,Silver Creek E10,7,10,69,68
+2020,R64,East,Red River E02,Mt. Carver E15,2,15,84,69
+2020,R32,East,Granite Tech E09,Northbrook E01,9,1,77,76
+2020,R32,East,Wolf Mountain E04,Wolf Mountain E05,4,5,70,64
+2020,R32,East,Ironwood E06,Lakeshore E14,6,14,70,63
+2020,R32,East,Red River E02,Ironwood E07,2,7,72,69
+2020,S16,East,Granite Tech E09,Wolf Mountain E04,9,4,74,67
+2020,S16,East,Ironwood E06,Red River E02,6,2,77,71
+2020,E8,East,Granite Tech E09,Ironwood E06,9,6,77,71
+2020,R64,West,Red River W01,Cedar Ridge W16,1,16,77,61
+2020,R64,West,Blue Harbor W08,Silver Creek W09,8,9,68,63
+2020,R64,West,Winchester W05,Ridgeview W12,5,12,74,72
+2020,R64,West,Granite Tech W13,Bay Point W04,13,4,80,67
+2020,R64,West,Palmetto State W11,Mt. Carver W06,11,6,76,66
+2020,R64,West,Pine Forest W03,Red River W14,3,14,80,74
+2020,R64,West,Bay Point W07,Mt. Carver W10,7,10,72,59
+2020,R64,West,Pine Forest W02,Mt. Carver W15,2,15,78,71
+2020,R32,West,Red River W01,Blue Harbor W08,1,8,74,64
+2020,R32,West,Winchester W05,Granite Tech W13,5,13,72,67
+2020,R32,West,Pine Forest W03,Palmetto State W11,3,11,80,75
+2020,R32,West,Pine Forest W02,Bay Point W07,2,7,71,71
+2020,S16,West,Red River W01,Winchester W05,1,5,74,67
+2020,S16,West,Pine Forest W02,Pine Forest W03,2,3,75,68
+2020,E8,West,Red River W01,Pine Forest W02,1,2,75,72
+2020,R64,South,Red River S01,Granite Tech S16,1,16,82,60
+2020,R64,South,Silver Creek S08,Mt. Carver S09,8,9,70,69
+2020,R64,South,Red River S05,Ironwood S12,5,12,79,68
+2020,R64,South,Palmetto State S13,Wolf Mountain S04,13,4,76,70
+2020,R64,South,Fox Valley S06,Winchester S11,6,11,70,65
+2020,R64,South,Lakeshore S03,Bay Point S14,3,14,71,65
+2020,R64,South,Pine Forest S07,Silver Creek S10,7,10,73,66
+2020,R64,South,Granite Tech S02,Fox Valley S15,2,15,75,65
+2020,R32,South,Red River S01,Silver Creek S08,1,8,80,64
+2020,R32,South,Red River S05,Palmetto State S13,5,13,87,72
+2020,R32,South,Fox Valley S06,Lakeshore S03,6,3,72,68
+2020,R32,South,Pine Forest S07,Granite Tech S02,7,2,68,62
+2020,S16,South,Red River S01,Red River S05,1,5,78,66
+2020,S16,South,Pine Forest S07,Fox Valley S06,7,6,72,66
+2020,E8,South,Red River S01,Pine Forest S07,1,7,82,69
+2020,R64,Midwest,Blue Harbor M01,Fox Valley M16,1,16,71,62
+2020,R64,Midwest,Lakeshore M08,Blue Harbor M09,8,9,72,70
+2020,R64,Midwest,Pine Forest M05,Ironwood M12,5,12,74,71
+2020,R64,Midwest,Cedar Ridge M04,Silver Creek M13,4,13,75,65
+2020,R64,Midwest,Wolf Mountain M06,Silver Creek M11,6,11,66,66
+2020,R64,Midwest,Mt. Carver M03,Mt. Carver M14,3,14,72,62
+2020,R64,Midwest,Red River M07,Wolf Mountain M10,7,10,78,72
+2020,R64,Midwest,Cedar Ridge M02,Wolf Mountain M15,2,15,75,63
+2020,R32,Midwest,Blue Harbor M01,Lakeshore M08,1,8,74,65
+2020,R32,Midwest,Pine Forest M05,Cedar Ridge M04,5,4,74,74
+2020,R32,Midwest,Wolf Mountain M06,Mt. Carver M03,6,3,77,76
+2020,R32,Midwest,Red River M07,Cedar Ridge M02,7,2,82,74
+2020,S16,Midwest,Blue Harbor M01,Pine Forest M05,1,5,71,70
+2020,S16,Midwest,Wolf Mountain M06,Red River M07,6,7,73,70
+2020,E8,Midwest,Blue Harbor M01,Wolf Mountain M06,1,6,79,72
+2020,F4,FinalFour,Red River W01,Granite Tech E09,1,9,68,63
+2020,F4,FinalFour,Blue Harbor M01,Red River S01,1,1,75,74
+2020,NCG,FinalFour,Blue Harbor M01,Red River W01,1,1,82,77
+2021,R64,East,Blue Harbor E01,Palmetto State E16,1,16,72,67
+2021,R64,East,Winchester E09,Ironwood E08,9,8,74,73
+2021,R64,East,Fox Valley E05,Blue Harbor E12,5,12,68,67
+2021,R64,East,Fox Valley E04,Pine Forest E13,4,13,69,58
+2021,R64,East,Cedar Ridge E06,Ironwood E11,6,11,74,64
+2021,R64,East,Palmetto State E03,Ironwood E14,3,14,75,67
+2021,R64,East,Silver Creek E10,Silver Creek E07,10,7,64,62
+2021,R64,East,Granite Tech E15,Winchester E02,15,2,73,59
+2021,R32,East,Blue Harbor E01,Winchester E09,1,9,68,68
+2021,R32,East,Fox Valley E04,Fox Valley E05,4,5,71,69
+2021,R32,East,Cedar Ridge E06,Palmetto State E03,6,3,76,68
+2021,R32,East,Granite Tech E15,Silver Creek E10,15,10,73,61
+2021,S16,East,Blue Harbor E01,Fox Valley E04,1,4,71,67
+2021,S16,East,Cedar Ridge E06,Granite Tech E15,6,15,70,66
+2021,E8,East,Blue Harbor E01,Cedar Ridge E06,1,6,67,61
+2021,R64,West,Lakeshore W01,Red River W16,1,16,76,65
+2021,R64,West,Mt. Carver W09,Winchester W08,9,8,77,68
+2021,R64,West,Fox Valley W05,Winchester W12,5,12,74,68
+2021,R64,West,Silver Creek W04,Silver Creek W13,4,13,73,71
+2021,R64,West,Wolf Mountain W11,Red River W06,11,6,68,67
+2021,R64,West,Red River W03,Northbrook W14,3,14,86,68
+2021,R64,West,Granite Tech W07,Mt. Carver W10,7,10,76,75
+2021,R64,West,Lakeshore W02,Pine Forest W15,2,15,69,57
+2021,R32,West,Lakeshore W01,Mt. Carver W09,1,9,79,66
+2021,R32,West,Fox Valley W05,Silver Creek W04,5,4,74,71
+2021,R32,West,Red River W03,Wolf Mountain W11,3,11,74,72
+2021,R32,West,Lakeshore W02,Granite Tech W07,2,7,69,68
+2021,S16,West,Fox Valley W05,Lakeshore W01,5,1,78,74
+2021,S16,West,Lakeshore W02,Red River W03,2,3,73,70
+2021,E8,West,Lakeshore W02,Fox Valley W05,2,5,77,58
+2021,R64,South,Lakeshore S01,Bay Point S16,1,16,75,64
+2021,R64,South,Northbrook S08,Palmetto State S09,8,9,69,60
+2021,R64,South,Wolf Mountain S05,Ridgeview S12,5,12,74,69
+2021,R64,South,Ridgeview S04,Fox Valley S13,4,13,74,62
+2021,R64,South,Blue Harbor S06,Pine Forest S11,6,11,71,71
+2021,R64,South,Wolf Mountain S03,Mt. Carver S14,3,14,78,66
+2021,R64,South,Pine Forest S10,Silver Creek S07,10,7,67,65
+2021,R64,South,Granite Tech S02,Lakeshore S15,2,15,78,64
+2021,R32,South,Lakeshore S01,Northbrook S08,1,8,74,70
+2021,R32,South,Ridgeview S04,Wolf Mountain S05,4,5,77,73
+2021,R32,South,Wolf Mountain S03,Blue Harbor S06,3,6,73,64
+2021,R32,South,Pine Forest S10,Granite Tech S02,10,2,75,66
+2021,S16,South,Ridgeview S04,Lakeshore S01,4,1,80,69
+2021,S16,South,Wolf Mountain S03,Pine Forest S10,3,10,75,66
+2021,E8,South,Wolf Mountain S03,Ridgeview S04,3,4,71,71
+2021,R64,Midwest,Cedar Ridge M01,Winchester M16,1,16,75,58
+2021,R64,Midwest,Winchester M08,Wolf Mountain M09,8,9,59,58
+2021,R64,Midwest,Fox Valley M05,Silver Creek M12,5,12,77,65
+2021,R64,Midwest,Blue Harbor M04,Ironwood M13,4,13,62,60
+2021,R64,Midwest,Silver Creek M06,Blue Harbor M11,6,11,74,66
+2021,R64,Midwest,Fox Valley M03,Pine Forest M14,3,14,72,62
+2021,R64,Midwest,Fox Valley M07,Red River M10,7,10,74,69
+2021,R64,Midwest,Wolf Mountain M02,Northbrook M15,2,15,75,66
+2021,R32,Midwest,Cedar Ridge M01,Winchester M08,1,8,76,57
+2021,R32,Midwest,Blue Harbor M04,Fox Valley M05,4,5,72,69
+2021,R32,Midwest,Fox Valley M03,Silver Creek M06,3,6,68,66
+2021,R32,Midwest,Wolf Mountain M02,Fox Valley M07,2,7,71,68
+2021,S16,Midwest,Cedar Ridge M01,Blue Harbor M04,1,4,69,61
+2021,S16,Midwest,Fox Valley M03,Wolf Mountain M02,3,2,73,72
+2021,E8,Midwest,Cedar Ridge M01,Fox Valley M03,1,3,72,67
+2021,F4,FinalFour,Blue Harbor E01,Lakeshore W02,1,2,67,65
+2021,F4,FinalFour,Wolf Mountain S03,Cedar Ridge M01,3,1,68,67
+2021,NCG,FinalFour,Blue Harbor E01,Wolf Mountain S03,1,3,68,65
+2022,R64,East,Ironwood E01,Blue Harbor E16,1,16,81,60
+2022,R64,East,Red River E08,Lakeshore E09,8,9,73,68
+2022,R64,East,Northbrook E05,Palmetto State E12,5,12,70,68
+2022,R64,East,Wolf Mountain E04,Granite Tech E13,4,13,70,64
+2022,R64,East,Ridgeview E06,Lakeshore E11,6,11,69,69
+2022,R64,East,Granite Tech E03,Fox Valley E14,3,14,81,66
+2022,R64,East,Lakeshore E07,Lakeshore E10,7,10,70,69
+2022,R64,East,Ironwood E02,Pine Forest E15,2,15,69,60
+2022,R32,East,Ironwood E01,Red River E08,1,8,72,71
+2022,R32,East,Wolf Mountain E04,Northbrook E05,4,5,74,67
+2022,R32,East,Granite Tech E03,Ridgeview E06,3,6,75,68
+2022,R32,East,Ironwood E02,Lakeshore E07,2,7,70,67
+2022,S16,East,Ironwood E01,Wolf Mountain E04,1,4,62,59
+2022,S16,East,Granite Tech E03,Ironwood E02,3,2,68,68
+2022,E8,East,Granite Tech E03,Ironwood E01,3,1,68,67
+2022,R64,West,Wolf Mountain W01,Lakeshore W16,1,16,70,63
+2022,R64,West,Ironwood W08,Ironwood W09,8,9,79,78
+2022,R64,West,Lakeshore W05,Granite Tech W12,5,12,71,67
+2022,R64,West,Silver Creek W04,Granite Tech W13,4,13,74,67
+2022,R64,West,Red River W06,Palmetto State W11,6,11,66,65
+2022,R64,West,Fox Valley W03,Northbrook W14,3,14,72,68
+2022,R64,West,Bay Point W10,Granite Tech W07,10,7,72,67
+2022,R64,West,Palmetto State W02,Mt. Carver W15,2,15,77,62
+2022,R32,West,Wolf Mountain W01,Ironwood W08,1,8,78,75
+2022,R32,West,Lakeshore W05,Silver Creek W04,5,4,73,65
+2022,R32,West,Fox Valley W03,Red River W06,3,6,74,74
+2022,R32,West,Palmetto State W02,Bay Point W10,2,10,71,65
+2022,S16,West,Wolf Mountain W01,Lakeshore W05,1,5,69,68
+2022,S16,West,Palmetto State W02,Fox Valley W03,2,3,72,70
+2022,E8,West,Palmetto State W02,Wolf Mountain W01,2,1,69,64
+2022,R64,South,Red River S01,Blue Harbor S16,1,16,74,61
+2022,R64,South,Cedar Ridge S08,Fox Valley S09,8,9,74,67
+2022,R64,South,Ironwood S12,Wolf Mountain S05,12,5,73,63
+2022,R64,South,Mt. Carver S04,Ridgeview S13,4,13,71,64
+2022,R64,South,Ironwood S11,Fox Valley S06,11,6,73,68
+2022,R64,South,Fox Valley S03,Red River S14,3,14,65,58
+2022,R64,South,Winchester S10,Ridgeview S07,10,7,71,69
+2022,R64,South,Winchester S02,Blue Harbor S15,2,15,73,67
+2022,R32,South,Cedar Ridge S08,Red River S01,8,1,73,68
+2022,R32,South,Mt. Carver S04,Ironwood S12,4,12,74,70
+2022,R32,South,Fox Valley S03,Ironwood S11,3,11,68,61
+2022,R32,South,Winchester S10,Winchester S02,10,2,73,64
+2022,S16,South,Cedar Ridge S08,Mt. Carver S04,8,4,70,65
+2022,S16,South,Fox Valley S03,Winchester S10,3,10,73,68
+2022,E8,South,Cedar Ridge S08,Fox Valley S03,8,3,72,69
+2022,R64,Midwest,Fox Valley M01,Blue Harbor M16,1,16,69,65
+2022,R64,Midwest,Ironwood M09,Fox Valley M08,9,8,72,63
+2022,R64,Midwest,Silver Creek M05,Palmetto State M12,5,12,74,73
+2022,R64,Midwest,Granite Tech M04,Pine Forest M13,4,13,81,68
+2022,R64,Midwest,Palmetto State M06,Palmetto State M11,6,11,74,66
+2022,R64,Midwest,Cedar Ridge M03,Northbrook M14,3,14,69,68
+2022,R64,Midwest,Pine Forest M07,Lakeshore M10,7,10,70,67
+2022,R64,Midwest,Winchester M02,Wolf Mountain M15,2,15,73,66
+2022,R32,Midwest,Fox Valley M01,Ironwood M09,1,9,72,67
+2022,R32,Midwest,Silver Creek M05,Granite Tech M04,5,4,78,75
+2022,R32,Midwest,Cedar Ridge M03,Palmetto State M06,3,6,69,68
+2022,R32,Midwest,Winchester M02,Pine Forest M07,2,7,70,68
+2022,S16,Midwest,Silver Creek M05,Fox Valley M01,5,1,73,72
+2022,S16,Midwest,Cedar Ridge M03,Winchester M02,3,2,70,62
+2022,E8,Midwest,Cedar Ridge M03,Silver Creek M05,3,5,72,71
+2022,F4,FinalFour,Palmetto State W02,Granite Tech E03,2,3,67,67
+2022,F4,FinalFour,Cedar Ridge M03,Cedar Ridge S08,3,8,70,67
+2022,NCG,FinalFour,Palmetto State W02,Cedar Ridge M03,2,3,71,68
+2023,R64,East,Northbrook E01,Ironwood E16,1,16,72,61
+2023,R64,East,Mt. Carver E08,Palmetto State E09,8,9,74,72
+2023,R64,East,Ridgeview E05,Blue Harbor E12,5,12,75,69
+2023,R64,East,Red River E13,Palmetto State E04,13,4,70,58
+2023,R64,East,Pine Forest E11,Ridgeview E06,11,6,79,72
+2023,R64,East,Red River E03,Mt. Carver E14,3,14,73,61
+2023,R64,East,Blue Harbor E07,Cedar Ridge E10,7,10,79,70
+2023,R64,East,Ironwood E02,Fox Valley E15,2,15,85,66
+2023,R32,East,Northbrook E01,Mt. Carver E08,1,8,72,68
+2023,R32,East,Ridgeview E05,Red River E13,5,13,75,61
+2023,R32,East,Red River E03,Pine Forest E11,3,11,71,62
+2023,R32,East,Ironwood E02,Blue Harbor E07,2,7,71,70
+2023,S16,East,Ridgeview E05,Northbrook E01,5,1,73,70
+2023,S16,East,Red River E03,Ironwood E02,3,2,72,69
+2023,E8,East,Ridgeview E05,Red River E03,5,3,69,69
+2023,R64,West,Palmetto State W01,Cedar Ridge W16,1,16,77,69
+2023,R64,West,Silver Creek W09,Ironwood W08,9,8,72,65
+2023,R64,West,Fox Valley W12,Pine Forest W05,12,5,73,73
+2023,R64,West,Mt. Carver W04,Cedar Ridge W13,4,13,72,64
+2023,R64,West,Winchester W06,Silver Creek W11,6,11,72,62
+2023,R64,West,Ridgeview W03,Ironwood W14,3,14,71,63
+2023,R64,West,Silver Creek W07,Fox Valley W10,7,10,67,63
+2023,R64,West,Ridgeview W02,Cedar Ridge W15,2,15,73,60
+2023,R32,West,Silver Creek W09,Palmetto State W01,9,1,76,65
+2023,R32,West,Mt. Carver W04,Fox Valley W12,4,12,72,69
+2023,R32,West,Winchester W06,Ridgeview W03,6,3,70,67
+2023,R32,West,Ridgeview W02,Silver Creek W07,2,7,76,73
+2023,S16,West,Mt. Carver W04,Silver Creek W09,4,9,72,69
+2023,S16,West,Ridgeview W02,Winchester W06,2,6,79,73
+2023,E8,West,Mt. Carver W04,Ridgeview W02,4,2,77,68
+2023,R64,South,Cedar Ridge S16,Wolf Mountain S01,16,1,81,62
+2023,R64,South,Blue Harbor S08,Cedar Ridge S09,8,9,69,69
+2023,R64,South,Red River S05,Northbrook S12,5,12,68,68
+2023,R64,South,Pine Forest S04,Cedar Ridge S13,4,13,75,66
+2023,R64,South,Ridgeview S06,Granite Tech S11,6,11,69,65
+2023,R64,South,Granite Tech S03,Blue Harbor S14,3,14,72,61
+2023,R64,South,Northbrook S10,Granite Tech S07,10,7,79,74
+2023,R64,South,Northbrook S02,Ironwood S15,2,15,75,65
+2023,R32,South,Blue Harbor S08,Cedar Ridge S16,8,16,80,74
+2023,R32,South,Red River S05,Pine Forest S04,5,4,77,76
+2023,R32,South,Ridgeview S06,Granite Tech S03,6,3,64,63
+2023,R32,South,Northbrook S02,Northbrook S10,2,10,75,74
+2023,S16,South,Red River S05,Blue Harbor S08,5,8,73,72
+2023,S16,South,Northbrook S02,Ridgeview S06,2,6,69,69
+2023,E8,South,Red River S05,Northbrook S02,5,2,70,69
+2023,R64,Midwest,Blue Harbor M16,Cedar Ridge M01,16,1,79,65
+2023,R64,Midwest,Cedar Ridge M08,Blue Harbor M09,8,9,72,66
+2023,R64,Midwest,Blue Harbor M12,Mt. Carver M05,12,5,69,67
+2023,R64,Midwest,Ridgeview M04,Blue Harbor M13,4,13,70,65
+2023,R64,Midwest,Lakeshore M06,Palmetto State M11,6,11,69,64
+2023,R64,Midwest,Lakeshore M03,Lakeshore M14,3,14,70,64
+2023,R64,Midwest,Ironwood M07,Northbrook M10,7,10,71,66
+2023,R64,Midwest,Northbrook M02,Northbrook M15,2,15,73,54
+2023,R32,Midwest,Cedar Ridge M08,Blue Harbor M16,8,16,71,60
+2023,R32,Midwest,Blue Harbor M12,Ridgeview M04,12,4,74,68
+2023,R32,Midwest,Lakeshore M06,Lakeshore M03,6,3,68,65
+2023,R32,Midwest,Northbrook M02,Ironwood M07,2,7,67,66
+2023,S16,Midwest,Blue Harbor M12,Cedar Ridge M08,12,8,75,65
+2023,S16,Midwest,Northbrook M02,Lakeshore M06,2,6,67,58
+2023,E8,Midwest,Northbrook M02,Blue Harbor M12,2,12,71,60
+2023,F4,FinalFour,Mt. Carver W04,Ridgeview E05,4,5,75,65
+2023,F4,FinalFour,Northbrook M02,Red River S05,2,5,75,64
+2023,NCG,FinalFour,Mt. Carver W04,Northbrook M02,4,2,70,59
+2024,R64,East,Fox Valley E01,Ridgeview E16,1,16,74,68
+2024,R64,East,Red River E08,Granite Tech E09,8,9,75,67
+2024,R64,East,Granite Tech E05,Northbrook E12,5,12,74,62
+2024,R64,East,Northbrook E13,Ironwood E04,13,4,75,66
+2024,R64,East,Silver Creek E06,Fox Valley E11,6,11,69,68
+2024,R64,East,Palmetto State E03,Silver Creek E14,3,14,74,70
+2024,R64,East,Palmetto State E07,Cedar Ridge E10,7,10,68,63
+2024,R64,East,Silver Creek E02,Granite Tech E15,2,15,86,64
+2024,R32,East,Fox Valley E01,Red River E08,1,8,78,74
+2024,R32,East,Granite Tech E05,Northbrook E13,5,13,78,69
+2024,R32,East,Silver Creek E06,Palmetto State E03,6,3,71,71
+2024,R32,East,Silver Creek E02,Palmetto State E07,2,7,78,68
+2024,S16,East,Fox Valley E01,Granite Tech E05,1,5,71,69
+2024,S16,East,Silver Creek E02,Silver Creek E06,2,6,75,69
+2024,E8,East,Fox Valley E01,Silver Creek E02,1,2,81,77
+2024,R64,West,Lakeshore W01,Wolf Mountain W16,1,16,82,67
+2024,R64,West,Winchester W08,Blue Harbor W09,8,9,69,68
+2024,R64,West,Winchester W05,Palmetto State W12,5,12,73,62
+2024,R64,West,Bay Point W13,Palmetto State W04,13,4,74,65
+2024,R64,West,Northbrook W11,Mt. Carver W06,11,6,70,61
+2024,R64,West,Cedar Ridge W03,Fox Valley W14,3,14,74,64
+2024,R64,West,Fox Valley W10,Silver Creek W07,10,7,76,71
+2024,R64,West,Palmetto State W15,Lakeshore W02,15,2,67,60
+2024,R32,West,Lakeshore W01,Winchester W08,1,8,67,65
+2024,R32,West,Winchester W05,Bay Point W13,5,13,71,65
+2024,R32,West,Cedar Ridge W03,Northbrook W11,3,11,76,57
+2024,R32,West,Fox Valley W10,Palmetto State W15,10,15,72,67
+2024,S16,West,Lakeshore W01,Winchester W05,1,5,69,64
+2024,S16,West,Cedar Ridge W03,Fox Valley W10,3,10,72,62
+2024,E8,West,Lakeshore W01,Cedar Ridge W03,1,3,69,64
+2024,R64,South,Silver Creek S01,Winchester S16,1,16,68,68
+2024,R64,South,Ironwood S08,Wolf Mountain S09,8,9,73,72
+2024,R64,South,Ironwood S12,Ironwood S05,12,5,80,69
+2024,R64,South,Palmetto State S04,Northbrook S13,4,13,70,60
+2024,R64,South,Blue Harbor S11,Palmetto State S06,11,6,73,67
+2024,R64,South,Mt. Carver S03,Ironwood S14,3,14,73,60
+2024,R64,South,Pine Forest S07,Cedar Ridge S10,7,10,72,71
+2024,R64,South,Silver Creek S02,Silver Creek S15,2,15,76,61
+2024,R32,South,Silver Creek S01,Ironwood S08,1,8,65,60
+2024,R32,South,Palmetto State S04,Ironwood S12,4,12,76,72
+2024,R32,South,Blue Harbor S11,Mt. Carver S03,11,3,72,72
+2024,R32,South,Pine Forest S07,Silver Creek S02,7,2,70,64
+2024,S16,South,Palmetto State S04,Silver Creek S01,4,1,74,71
+2024,S16,South,Pine Forest S07,Blue Harbor S11,7,11,76,63
+2024,E8,South,Palmetto State S04,Pine Forest S07,4,7,77,74
+2024,R64,Midwest,Bay Point M01,Mt. Carver M16,1,16,76,64
+2024,R64,Midwest,Pine Forest M09,Fox Valley M08,9,8,71,71
+2024,R64,Midwest,Ironwood M12,Bay Point M05,12,5,75,66
+2024,R64,Midwest,Mt. Carver M04,Mt. Carver M13,4,13,71,63
+2024,R64,Midwest,Mt. Carver M06,Red River M11,6,11,76,65
+2024,R64,Midwest,Pine Forest M03,Winchester M14,3,14,82,69
+2024,R64,Midwest,Winchester M10,Red River M07,10,7,68,66
+2024,R64,Midwest,Pine Forest M02,Granite Tech M15,2,15,73,67
+2024,R32,Midwest,Bay Point M01,Pine Forest M09,1,9,76,69
+2024,R32,Midwest,Ironwood M12,Mt. Carver M04,12,4,72,72
+2024,R32,Midwest,Pine Forest M03,Mt. Carver M06,3,6,72,71
+2024,R32,Midwest,Winchester M10,Pine Forest M02,10,2,73,63
+2024,S16,Midwest,Bay Point M01,Ironwood M12,1,12,76,72
+2024,S16,Midwest,Winchester M10,Pine Forest M03,10,3,69,68
+2024,E8,Midwest,Bay Point M01,Winchester M10,1,10,70,68
+2024,F4,FinalFour,Lakeshore W01,Fox Valley E01,1,1,66,64
+2024,F4,FinalFour,Palmetto State S04,Bay Point M01,4,1,81,77
+2024,NCG,FinalFour,Palmetto State S04,Lakeshore W01,4,1,76,73
